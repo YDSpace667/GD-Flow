@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional approximate neighbor search, used by --graph-backend auto.
+faiss-cpu>=1.7.4,<2

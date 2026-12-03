@@ -1,0 +1,7 @@
+# Install/reuse a CUDA-enabled PyTorch build compatible with the server driver.
+torch>=2.1,<3
+filelock>=3,<4
+numpy>=1.24,<3
+scipy>=1.10,<2
+scikit-learn>=1.3,<2
+tqdm>=4.65,<5
